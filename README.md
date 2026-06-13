@@ -1,22 +1,30 @@
 # Hey, I'm Mark 👋
 
-Fullstack developer specializing in GCP and AI-powered applications.
+Fullstack developer specializing in AI-powered applications and 
+cloud infrastructure on Google Cloud Platform.
 🥇 **Google Cloud Associate Cloud Engineer (ACE)**
 
-I build end-to-end products — from React/Next.js frontends to 
-Python/Node.js backends — and deploy them on Google Cloud Platform.
+## What I build
+End-to-end products — multi-agent AI systems, RAG pipelines, 
+and scalable cloud backends deployed to production for 
+enterprise clients.
 
-**What I work with:**
+## Stack
 - **Frontend:** React, Next.js, TypeScript
-- **Backend:** Node.js, Python, FastAPI
-- **AI:** Google ADK, Vertex AI, Gemini Live, RAG pipelines
-- **GCP:** Cloud Run, Firestore, BigQuery, Cloud Tasks, Terraform
-- **Auth & Security:** JWT, Firebase Auth, Workload Identity Federation
+- **Backend:** Python, FastAPI, Node.js
+- **AI:** Google ADK, Vertex AI, Gemini Live, RAG pipelines, LangChain
+- **GCP:** Cloud Run, Firestore, BigQuery, Eventarc, Cloud Tasks, Terraform
+- **Auth:** JWT, Firebase Auth, Workload Identity Federation
 
-**Recent projects:**
-- 🏥 Voice AI agent for medical outreach (Gemini Live + Twilio + ADK)
-- 🖼️ Event-driven image pipeline (Terraform + Eventarc + Cloud Functions)
-- 🤖 AI agent platform with RBAC and multi-tenant architecture
+## Projects
+🤖 **Multi-agent AI platform** — RBAC, multi-tenant architecture, 
+deployed on GCP Cloud Run
+
+🏥 **Voice AI agent for medical outreach** — real-time voice 
+pipeline with Gemini Live + Twilio + ADK
+
+🖼️ **Event-driven image pipeline** — fully automated with 
+Terraform + Eventarc + Cloud Functions
 
 📫 **LinkedIn:** linkedin.com/in/marktaratynov
 
