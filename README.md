@@ -12,7 +12,7 @@ Most of my work sits in the gap between a demo that impresses and a system peopl
 - **Backend:** Python, FastAPI, Node.js
 - **Frontend:** React, TypeScript, Next.js
 - **Data:** PostgreSQL, Firestore, BigQuery
-- **Cloud/Infra:** GCP (Cloud Run, Cloud SQL, BigQuery, IAM), Terraform, Eventarc, Cloud Tasks, Pub/Sub
+- **Cloud/Infra:** GCP (Cloud Run, Cloud SQL, IAM), Terraform, Eventarc, Cloud Tasks, Pub/Sub
 - **Integrations:** Microsoft Graph, n8n
 - **Auth:** JWT, Firebase Auth, Workload Identity Federation
 
