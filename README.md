@@ -28,10 +28,10 @@ Real-time voice pipeline with Gemini Live, Twilio and Google ADK.
 Fully automated with Terraform, Eventarc and Cloud Functions.
 
 ## Stack
-
-**AI:** Google ADK, MCP, Vertex AI, RAG, evals, multi-agent systems
-**Backend:** Python, FastAPI, Node.js · **Frontend:** React, TypeScript, Next.js
-**Data:** PostgreSQL (pgvector, RLS), Firestore, BigQuery
-**Cloud:** GCP (Cloud Run, Cloud SQL, IAM, Pub/Sub, Cloud Tasks, Eventarc), Azure, Terraform
+- **AI:** Google ADK, MCP, Vertex AI, RAG, evals, multi-agent systems
+- **Backend:** Python, FastAPI, Node.js
+- **Frontend:** React, TypeScript, Next.js
+- **Data:** PostgreSQL (pgvector, RLS), Firestore, BigQuery
+- **Cloud:** GCP (Cloud Run, Cloud SQL, IAM, Pub/Sub, Cloud Tasks, Eventarc), Azure, Terraform
 
 [LinkedIn](https://linkedin.com/in/marktaratynov)
